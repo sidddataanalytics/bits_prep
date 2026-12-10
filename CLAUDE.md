@@ -12,7 +12,7 @@ One folder per week (W01-…) or assignment (A1-…).
 Python 3 with venv, FastAPI, Docker. VS Code on WSL 2 Ubuntu.
 
 # Commands
-- Activate env: source venv/bin/activate
+- Activate env: source .venv/bin/activate
 - Install deps: pip install -r requirements.txt
 - Run tests: pytest
 
